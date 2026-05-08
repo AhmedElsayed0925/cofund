@@ -11,7 +11,7 @@
 | # | Uppgift | Prio | Status |
 |---|---------|------|--------|
 | A.1.1 | Skapa GitHub-repo med monorepo-struktur | P0 | ✅ |
-| A.1.2 | Backend: FastAPI-projekt med config, CORS, health check | P0 | ⬜ |
+| A.1.2 | Backend: FastAPI-projekt med config, CORS, health check | P0 | ✅ |
 | A.1.3 | Databas: Supabase-projekt, initial schema (users, organizations, memberships) | P0 | ⬜ |
 | A.1.4 | Auth: Supabase Auth-integration, JWT-validering, auth provider abstraction | P0 | ⬜ |
 | A.1.5 | Frontend: Vite + React + TypeScript + Tailwind, design tokens, grundlayout | P0 | ⬜ |

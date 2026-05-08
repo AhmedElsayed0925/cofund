@@ -24,8 +24,8 @@ CoFund är en tvåsidig B2B-plattform som verifierar sociala företag, strukture
 ## Nuvarande fas
 
 Fas: A.1 — Fundament
-Senast avslutat: A.1.1 — Monorepo-struktur
-Nästa uppgift: A.1.2 — FastAPI-projekt med config, CORS, health check
+Senast avslutat: A.1.2 — FastAPI-projekt med config, CORS, health check
+Nästa uppgift: A.1.3 — Databas: Supabase-projekt, initial schema (users, organizations, memberships)
 
 ## Senaste låsta beslut
 
